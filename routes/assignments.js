@@ -1,3 +1,69 @@
+/**
+ * @swagger
+ * tags:
+ *   name: Assignments
+ *   description: Assignment management APIs
+ *
+ * /api/assignments:
+ *   get:
+ *     summary: Get all assignments
+ *     tags: [Assignments]
+ *     responses:
+ *       200:
+ *         description: List of assignments
+ *
+ *   post:
+ *     summary: Create an assignment
+ *     tags: [Assignments]
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             type: object
+ *             required: [title, course_id, deadline]
+ *             properties:
+ *               title:
+ *                 type: string
+ *               course_id:
+ *                 type: integer
+ *               deadline:
+ *                 type: string
+ *                 format: date
+ *               status:
+ *                 type: string
+ *                 enum: [Pending, In Progress, Completed]
+ *     responses:
+ *       201:
+ *         description: Assignment created
+ *
+ * /api/assignments/{id}:
+ *   put:
+ *     summary: Update an assignment
+ *     tags: [Assignments]
+ *     parameters:
+ *       - in: path
+ *         name: id
+ *         required: true
+ *         schema:
+ *           type: integer
+ *     responses:
+ *       200:
+ *         description: Assignment updated
+ *
+ *   delete:
+ *     summary: Delete an assignment
+ *     tags: [Assignments]
+ *     parameters:
+ *       - in: path
+ *         name: id
+ *         required: true
+ *         schema:
+ *           type: integer
+ *     responses:
+ *       200:
+ *         description: Assignment deleted
+ */
 const express = require('express');
 const router = express.Router();
 const db = require('../config/db');
