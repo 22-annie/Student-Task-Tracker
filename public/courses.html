@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>Course Management</h1>
+
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="assignments.html">Assignments</a>
+    </nav>
+
+    <h2>Add New Course</h2>
+
+    <form id="courseForm">
+        <input type="text" id="courseName" placeholder="Course Name" required>
+        <input type="text" id="courseCode" placeholder="Course Code" required>
+        <button type="submit">Add Course</button>
+    </form>
+
+    <h2>My Courses</h2>
+
+    <div id="courseList"></div>
+    <script src="js/courses.js"></script>
+
+</body>
+</html>

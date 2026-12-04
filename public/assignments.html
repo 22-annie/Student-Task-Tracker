@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignments</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>Assignment Management</h1>
+
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="assignments.html">Assignments</a>
+    </nav>
+
+    <h2>Add New Assignment</h2>
+
+    <form id="assignmentForm">
+        <input type="text" id="assignmentTitle"
+               placeholder="Assignment Title" required>
+
+        <input type="text" id="assignmentCourse"
+               placeholder="Course Name" required>
+
+        <input type="date" id="deadline" required>
+
+        <button type="submit">Add Assignment</button>
+    </form>
+
+    <h2>My Assignments</h2>
+
+    <div id="assignmentList"></div>
+
+    <script src="js/assignments.js"></script>
+
+</body>
+</html>
